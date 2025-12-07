@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460139058324",
+    "project_id": "ordertask-24f77",
+    "storage_bucket": "ordertask-24f77.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460139058324:android:912116fc4424fc71fa5081",
+        "android_client_info": {
+          "package_name": "com.example.orderstask"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCI6PqR7gKXXyRLaynWwTX4v0IOu19CWaI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
